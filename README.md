@@ -1,6 +1,7 @@
-# TryHackMe AoC 2026 — Side Quest 4: Hand Me Down
+# TryHackMe AoC 2026 Side Quest 4 - Windows privilege escalation via handle inheritance. Writeup by HaremCaffeine.
+
 <img width="1917" height="970" alt="Screenshot 2026-12-10 025150" src="https://github.com/user-attachments/assets/83ffea05-bebf-470e-a276-ad6e4435be42" />
-> **Writeup by HaremCaffeine** · *Live Laugh Love* ☕
+
 **Difficulty:** Medium
 **Category:** Windows Privilege Escalation
 **Completed:** December 2026
