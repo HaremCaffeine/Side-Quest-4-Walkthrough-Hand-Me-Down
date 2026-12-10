@@ -84,7 +84,7 @@ if ($idx -ge 0) {
 
 **Result:**
 ```
-THM{cr4sh_dump5_n3v3r_f0rg3t}
+THM{************}
 ```
 
 > **Lesson:** Crash dumps are essentially raw memory snapshots. When text tools fail, drop to bytes. UTF-16LE strings appear as `T\0D\0H\0A\0...` — grep won't see them, but a two-byte stride will.
@@ -336,7 +336,7 @@ type C:\Users\testuser\flag.txt
 
 **Result:**
 ```
-THM{4_d00r_k3pt_0p3n_f0r_y}
+THM{***********}
 ```
 
 ---
@@ -416,7 +416,7 @@ If this were a real finding:
 ---
 
 **Flags (my instance — yours will differ):**
-- Flag 1: `THM{cr4sh_dump5_n3v3r_f0rg3t}`
-- Flag 2: `THM{4_d00r_k3pt_0p3n_f0r_y}`
+- Flag 1: `THM{************}`
+- Flag 2: `THM{**********}`
 
 **Status:** ✅ Room completed
